@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <h1>🎓 Student Connect</h1>
+    <p>เชื่อมต่อข่าวสารและโอกาสในการทำงาน</p>
+  </header>
+
+  <nav class="navbar">
+    <button class="nav-btn active" data-page="home">หน้าแรก</button>
+    <button class="nav-btn" data-page="news">ข่าวสาร</button>
+    <button class="nav-btn" data-page="jobs">งานพาร์ทไทม์</button>
+    <button class="nav-btn" data-page="apply">สมัครงาน</button>
+    <button class="nav-btn" data-page="employer">ผู้ประกอบการ</button>
+    <button class="nav-btn" data-page="about">เกี่ยวกับเรา</button>
+  </nav>
+
+  <main class="container">
+
+    <!-- หน้าแรก -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <h2>ยินดีต้อนรับสู่ Student Connect</h2>
+        <p>เว็บไซต์ประชาสัมพันธ์ข่าวสารและรวบรวมงานพาร์ทไทม์สำหรับนักเรียน</p>
+        <button class="main-btn" data-go="jobs">ค้นหางานพาร์ทไทม์</button>
+      </div>
+
+      <h2>บริการของเรา</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="emoji">📰</div>
+          <h3>ข่าวสาร</h3>
+          <p>ติดตามข่าวประชาสัมพันธ์</p>
+        </div>
+        <div class="card">
+          <div class="emoji">💼</div>
+          <h3>งานพาร์ทไทม์</h3>
+          <p>ค้นหาโอกาสในการทำงาน</p>
+        </div>
+        <div class="card">
+          <div class="emoji">📝</div>
+          <h3>สมัครงาน</h3>
+          <p>กรอกข้อมูลสมัครงาน</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- หน้าข่าวสาร -->
+    <section id="news" class="page">
+      <h2>📰 ข่าวสารประชาสัมพันธ์</h2>
+      <div id="newsList"></div>
+    </section>
+
+    <!-- หน้างานพาร์ทไทม์ -->
+    <section id="jobs" class="page">
+      <h2>💼 งานพาร์ทไทม์</h2>
+      <input
+        id="searchJob"
+        type="search"
+        placeholder="ค้นหาชื่องาน..."
+      >
+      <div id="jobList"></div>
+    </section>
+
+    <!-- หน้าสมัครงาน -->
+    <section id="apply" class="page">
+      <h2>📝 ใบสมัครงาน</h2>
+
+      <form id="applyForm">
+        <label for="fullname">ชื่อ-นามสกุล</label>
+        <input id="fullname" type="text" required placeholder="กรอกชื่อ-นามสกุล">
+
+        <label for="phone">เบอร์โทรศัพท์</label>
+        <input id="phone" type="tel" required placeholder="กรอกเบอร์โทรศัพท์">
+
+        <label for="position">ตำแหน่งงานที่ต้องการสมัคร</label>
+        <input id="position" type="text" required placeholder="กรอกตำแหน่งงาน">
+
+        <label for="resume">แนบ Resume (สำหรับสาธิต)</label>
+        <input id="resume" type="file" accept=".pdf,.doc,.docx">
+
+        <button class="main-btn" type="submit">ส่งใบสมัคร</button>
+      </form>
+
+      <p id="applyMessage" role="status"></p>
+    </section>
+
+    <!-- หน้าผู้ประกอบการ -->
+    <section id="employer" class="page">
+      <h2>🏢 ระบบผู้ประกอบการ</h2>
+      <p>รายชื่อผู้สมัครงานที่ส่งใบสมัครเข้ามา</p>
+      <div id="applicantList"></div>
+    </section>
+
+    <!-- หน้าเกี่ยวกับเรา -->
+    <section id="about" class="page">
+      <h2>เกี่ยวกับ Student Connect</h2>
+      <p>
+        Student Connect เป็นเว็บแอปพลิเคชันที่จัดทำขึ้นเพื่อประชาสัมพันธ์
+        ข่าวสารและรวบรวมข้อมูลประกาศงานพาร์ทไทม์
+        ช่วยให้นักเรียนสามารถเข้าถึงข้อมูลข่าวสารและโอกาสในการทำงาน
+        ได้สะดวกยิ่งขึ้น
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Student Connect | โครงงานนักเรียน</p>
+  </footer>
+
+</body>
+</html>
